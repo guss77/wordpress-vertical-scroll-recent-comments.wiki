@@ -5,4 +5,4 @@ The main reason for the fork is to allow theme authors to change the formatting 
 This repository contains the original and up to date pristine release of Vertical Scroll Recent Comments, in its `master` branch. All additional development is done in feature branch and released in non-semantically versioned tags.
 
 New features:
-* [Comment Formatting Filter]
+* [[Comment Formatting Filter]]
